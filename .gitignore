@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Next.js output
+.next/
+out/
+
+# Test and build output
+coverage/
+*.tsbuildinfo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Supabase local state
+supabase/.branches/
+supabase/.temp/
+
+# Local course content and ingestion review artifacts
+pilot-materials/*
+!pilot-materials/.gitkeep
+ingestion-reviews/
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+

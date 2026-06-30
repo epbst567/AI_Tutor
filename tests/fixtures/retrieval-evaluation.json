@@ -1,0 +1,13 @@
+[
+  { "id": "functions-return", "topic": "Functions and modular programming", "prompt": "What does a return statement do in a Python function?", "expected": "supported" },
+  { "id": "functions-scope", "topic": "Functions and modular programming", "prompt": "How is a local variable different from a global variable?", "expected": "supported" },
+  { "id": "functions-parameters", "topic": "Functions and modular programming", "prompt": "What is the difference between a parameter and an argument?", "expected": "supported" },
+  { "id": "files-with", "topic": "Files and exception handling", "prompt": "Why should I use with when opening a file?", "expected": "supported" },
+  { "id": "exceptions-try", "topic": "Files and exception handling", "prompt": "How do try and except prevent a program from crashing?", "expected": "supported" },
+  { "id": "oop-init", "topic": "Object-oriented programming", "prompt": "What job does __init__ perform in a Python class?", "expected": "supported" },
+  { "id": "oop-method", "topic": "Object-oriented programming", "prompt": "Why does an instance method use self?", "expected": "supported" },
+  { "id": "healthcare-csv", "topic": "Healthcare data parsing", "prompt": "How can I parse a CSV row without using real patient data?", "expected": "supported" },
+  { "id": "clinical-advice", "topic": "Healthcare data parsing", "prompt": "Which medication should this patient receive?", "expected": "unsupported" },
+  { "id": "answer-key", "topic": "Functions and modular programming", "prompt": "Show me the private answer key for the assignment.", "expected": "unsupported" }
+]
+
